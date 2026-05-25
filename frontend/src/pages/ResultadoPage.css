@@ -1,0 +1,180 @@
+.resultado-page {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  padding: 48px 56px;
+  display: flex;
+  flex-direction: column;
+  color: #000000;
+}
+
+.content {
+  flex: 1;
+  max-width: 520px;
+  width: 100%;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.nome-usuario {
+  text-align: center;
+  font-size: 14px;
+  color: #666666;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  margin: 0 0 32px 0;
+}
+
+.pontuacao-bloco {
+  text-align: center;
+  padding: 36px 0;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 36px;
+}
+
+.pontuacao-valor {
+  display: block;
+  font-size: 72px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.pontuacao-max {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #999999;
+  margin-top: 10px;
+}
+
+.respostas-titulo {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #666666;
+  margin: 0 0 18px 0;
+}
+
+.respostas-lista {
+  margin-bottom: 36px;
+}
+
+.resposta-item {
+  padding: 14px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.resposta-item:last-child {
+  border-bottom: none;
+}
+
+.resposta-cabecalho {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.resposta-numero {
+  font-weight: 300;
+  color: #999999;
+  font-size: 13px;
+}
+
+.resposta-pergunta {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+.resposta-detalhe {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 22px;
+}
+
+.resposta-texto {
+  font-size: 13px;
+  color: #666666;
+  font-weight: 300;
+}
+
+.resposta-pontos {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 2px;
+  letter-spacing: 0.5px;
+}
+
+.resposta-pontos.positivo {
+  background: #f5f5f5;
+  color: #333333;
+}
+
+.resposta-pontos.zero {
+  color: #cccccc;
+}
+
+.acoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  width: 100%;
+  padding: 16px;
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover:not(:disabled) {
+  background: #333333;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-secundario {
+  background: transparent;
+  color: #999999;
+  border: 1px solid #dddddd;
+  padding: 14px;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+.btn-secundario:hover {
+  border-color: #000000;
+  color: #000000;
+  background: transparent;
+}
+
+.loading-text {
+  text-align: center;
+  color: #999999;
+  font-weight: 300;
+}
+
+.error {
+  text-align: center;
+  color: #cc0000;
+  font-weight: 300;
+}
